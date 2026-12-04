@@ -195,7 +195,7 @@ export default function Home() {
         <div className="pt-22 md:pt-42 lg:pt-70 3xl:pt-90 relative z-10">
           <h2 className="text-[#69301B] text-center leading-tight text-[12px] md:text-2xl lg:text-[52px] pb-0
                           md:pb-40 lg:pb-110 3xl:pb-115 flex flex-col items-center">
-            <span className="parisienne-regular">Varun Prasad</span>
+            <span className="parisienne-regular">Rakesh Kumar</span>
             <span className="jacques-francois text-xs md:text-2xl lg:text-[28px] tracking-widest">WEDS</span>
             <span className="parisienne-regular">Yuvashri</span>
           </h2>
@@ -243,7 +243,7 @@ export default function Home() {
 
             <h2 className="eb-garamond font-medium text-[#C26F02] text-center mt-4 text-3xl md:text-5xl lg:text-[64px] leading-tight">
               <span className="eb-garamond font-medium text-[#C26F02] text-center lg:mt-10 mt-0 text-xl md:text-3xl lg:text-5xl leading-tight">
-                & </span>   <br /> VARUN PRASAD MBA
+                & </span>   <br /> Rakesh Kumar MBA
             </h2>
           </div>
 
